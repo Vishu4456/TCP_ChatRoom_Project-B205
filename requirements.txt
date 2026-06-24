@@ -1,0 +1,7 @@
+# TCP Chat Room – Python dependencies
+# All packages are from the standard library except those listed here.
+# tkinter ships with the official Python installer on Windows and macOS.
+# No third-party packages are required.
+#
+# To verify:
+#   python -c "import tkinter; print('tkinter OK')"
